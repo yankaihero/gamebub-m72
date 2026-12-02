@@ -76,7 +76,7 @@ build/M72Core-gamebub_rev4/M72Core-gamebub_rev4.bit
 
 ## Credits & Acknowledgments
 
-- **MiSTer FPGA Arcade-IremM72 Team** (wsoltys and contributors) for the original Irem M72 RTL and cycle-accurate V30 core.
+- **MiSTer FPGA Arcade-IremM72 Team** (wickerwaka and contributors) for the original Irem M72 RTL and cycle-accurate V30 core.
 - **JOTEGO (jt51)** for the YM2151 FM synthesis core.
 - **Game Bub** hardware and FPGA framework developers.
 
