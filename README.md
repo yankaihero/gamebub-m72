@@ -7,7 +7,7 @@ An FPGA port of the **Irem M72** arcade hardware core for the **Game Bub (Rev 4)
 - **Cycle-Accurate NEC V30 CPU** running with full microcode ROM support (v30_core).
 - **Full-Screen 720x480 Display (Exact 3:2 Fit)**: Native 384x256 output scaled at an exact 15:8 (1.875x) ratio in HandheldTop.scala, filling the entire 720x480 screen without cropping HUD elements.
 - **Full Audio Pipeline**: YM2151 (JT51) + sample DAC audio at 48 kHz stereo, with an optional hardware audio filter.
-- **SDRAM Architecture**: 64 MB SDRAM running at 96 MHz (CAS Latency 2) for CPU/tile/sprite/sample ROMs, with work RAM and MCU data in Block RAM.
+- **SDRAM Architecture**: 32 MB SDRAM (single chip) running at 96 MHz for CPU/tile/sprite/sample ROMs, with work RAM and MCU data in Block RAM.
 - **On-Device Settings Menu**: Switch between native **55Hz** and **60Hz** refresh rates and toggle the **Audio Filter** directly from the Game Bub menu.
 - **Upright Cabinet Default**: Configured to Upright mode (dip_sw = 16'hFDFF) to prevent automatic cocktail screen flipping.
 
