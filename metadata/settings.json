@@ -1,0 +1,36 @@
+{
+  "settings": [
+    {
+      "id": 1,
+      "label": "Refresh Rate",
+      "address": "0x00001000",
+      "type": "list",
+      "items": [
+        {
+          "label": "55Hz (Native)",
+          "value": "0x0"
+        },
+        {
+          "label": "60Hz",
+          "value": "0x1"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "Audio Filter",
+      "address": "0x00001004",
+      "type": "list",
+      "items": [
+        {
+          "label": "Off",
+          "value": "0x0"
+        },
+        {
+          "label": "On",
+          "value": "0x1"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Build outputs & logs
+build/
+out/
+*.log
+*.bit
+*.bin
+*.jou
+*.str
+.Xil/
+.mill/
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
+
+# ROMs (never commit copyrighted ROM files)
+*.m72
+*.rom
+*.zip
