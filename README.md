@@ -95,3 +95,9 @@ build/M72Core-gamebub_rev4/M72Core-gamebub_rev4.bit
 ## License
 
 This project is licensed under the **GNU General Public License v3.0 (GPL-3.0-or-later)** — matching the upstream MiSTer Arcade-IremM72 core.
+
+### Windows (No Python Required — Recommended)
+1. Download `tools/convert_m72.bat`.
+2. Place `convert_m72.bat`, your MiSTer `.mra` file(s), and the matching MAME `.zip` ROM sets into the same folder.
+3. Double-click `convert_m72.bat`. The converted `.m72` files will be generated in a `rom/` subfolder automatically.
+
