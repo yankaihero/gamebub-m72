@@ -15,6 +15,11 @@ An FPGA port of the **Irem M72** arcade hardware core for the **Game Bub (Rev 4)
 
 Game Bub uses the `.m72` extension to associate Irem M72 arcade games with this core. A `.m72` file is a single concatenated binary ROM image generated from a **MiSTer `.mra` file** and the matching **MAME `.zip` ROM set** (using the same binary layout as MiSTer / Analogue Pocket).
 
+### Windows (No Python Required — Recommended)
+1. Download `tools/convert_m72.bat`.
+2. Place `convert_m72.bat`, your MiSTer `.mra` file(s), and the matching MAME `.zip` ROM sets into the same folder.
+3. Double-click `convert_m72.bat`. The converted `.m72` files will be generated in a `rom/` subfolder automatically.
+
 ### How to Generate `.m72` Files
 
 1. Make sure **Python 3** is installed on your PC.
@@ -95,9 +100,3 @@ build/M72Core-gamebub_rev4/M72Core-gamebub_rev4.bit
 ## License
 
 This project is licensed under the **GNU General Public License v3.0 (GPL-3.0-or-later)** — matching the upstream MiSTer Arcade-IremM72 core.
-
-### Windows (No Python Required — Recommended)
-1. Download `tools/convert_m72.bat`.
-2. Place `convert_m72.bat`, your MiSTer `.mra` file(s), and the matching MAME `.zip` ROM sets into the same folder.
-3. Double-click `convert_m72.bat`. The converted `.m72` files will be generated in a `rom/` subfolder automatically.
-
