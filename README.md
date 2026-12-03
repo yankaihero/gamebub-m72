@@ -11,6 +11,18 @@ An FPGA port of the **Irem M72** arcade hardware core for the **Game Bub (Rev 4)
 - **On-Device Settings Menu**: Switch between native **55Hz** and **60Hz** refresh rates and toggle the **Audio Filter** directly from the Game Bub menu.
 - **Upright Cabinet Default**: Configured to Upright mode (dip_sw = 16'hFDFF) to prevent automatic cocktail screen flipping.
 
+## Preparing ROMs (`.m72`)
+
+Game Bub uses the `.m72` extension to associate Irem M72 arcade games with this core. A `.m72` file is a single concatenated binary ROM image generated from a **MiSTer `.mra` file** and the matching **MAME `.zip` ROM set** (using the same binary layout as MiSTer / Analogue Pocket).
+
+### How to Generate `.m72` Files
+
+1. Make sure **Python 3** is installed on your PC.
+2. Obtain the MiSTer `.mra` file for your game (from the [MiSTer Irem M72 repository](https://github.com/MiSTer-devel/Arcade-IremM72_MiSTer)) along with the corresponding MAME `.zip` ROM set(s).
+3. Run the included Python script (`mra2m72.py` / `tools/`):
+   ```bash
+   python3 mra2m72.py <path/to/game.mra> <path/to/mame_roms> <output.m72>
+   
 ## Tested Games
 
 - *R-Type*
