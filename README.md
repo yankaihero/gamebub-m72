@@ -20,7 +20,7 @@ Game Bub uses the `.m72` extension to associate Irem M72 arcade games with this 
 2. Place `convert_m72.bat`, your MiSTer `.mra` file(s), and the matching MAME `.zip` ROM sets into the same folder.
 3. Double-click `convert_m72.bat`. The converted `.m72` files will be generated in a `rom/` subfolder automatically.
 
-### How to Generate `.m72` Files
+### Using mra2m72.py
 
 1. Make sure **Python 3** is installed on your PC.
 2. Obtain the MiSTer `.mra` file for your game (from the [MiSTer Irem M72 repository](https://github.com/MiSTer-devel/Arcade-IremM72_MiSTer)) along with the corresponding MAME `.zip` ROM set(s).
